@@ -1,0 +1,215 @@
+{
+	"info": {
+		"_postman_id": "214593e7-7ece-4d17-a2d4-011dfe110a11",
+		"name": "Webshop",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "282121"
+	},
+	"item": [
+		{
+			"name": "Produkter",
+			"item": [
+				{
+					"name": "Hent produkter",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "1234",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost/webshop/products",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"webshop",
+								"products"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Hent et produkt",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost/webshop/products?id=3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"webshop",
+								"products"
+							],
+							"query": [
+								{
+									"key": "id",
+									"value": "3"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Opret produkt",
+					"protocolProfileBehavior": {
+						"followOriginalHttpMethod": true
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "name",
+									"value": "Munkekutte",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "En brun kutte, så du kan klæde dig ud som en middelaldermunk.",
+									"type": "text"
+								},
+								{
+									"key": "price",
+									"value": "255.50",
+									"type": "text"
+								},
+								{
+									"key": "weight",
+									"value": "447",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost/webshop/products",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"webshop",
+								"products"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Slet et produkt",
+					"protocolProfileBehavior": {
+						"followOriginalHttpMethod": true
+					},
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "name",
+									"value": "Latex sværd",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "Et en-håndssværd lavet af skum og latex og malet så det ligner et rigtigt sværd. Super godt til Live Rollespil",
+									"type": "text"
+								},
+								{
+									"key": "price",
+									"value": "114.00",
+									"type": "text"
+								},
+								{
+									"key": "weight",
+									"value": "300",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost/webshop/products?id=1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"webshop",
+								"products"
+							],
+							"query": [
+								{
+									"key": "id",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Rediger et produkt",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "name",
+									"value": "Latex sværd",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "Et en-håndssværd lavet af skum og latex og malet så det ligner et rigtigt sværd. Super godt til Live Rollespil",
+									"type": "text"
+								},
+								{
+									"key": "price",
+									"value": "114.00",
+									"type": "text"
+								},
+								{
+									"key": "weight",
+									"value": "300",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost/webshop/products?id=1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"path": [
+								"webshop",
+								"products"
+							],
+							"query": [
+								{
+									"key": "id",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
